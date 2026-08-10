@@ -1,0 +1,52 @@
+# Theme for the multi-agent research system.
+# Both light and dark are defined so the appearance toggle stays available.
+
+[theme]
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+codeFontSize = "0.85rem"
+baseFontSize = 15
+baseRadius = "8px"
+buttonRadius = "8px"
+linkUnderline = false
+showWidgetBorder = true
+headingFontSizes = ["34px", "24px", "19px", "16px", "14px", "13px"]
+headingFontWeights = [700, 600, 600, 500, 500, 500]
+
+[theme.light]
+primaryColor = "#4f46e5"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f5f5f7"
+codeBackgroundColor = "#f5f5f7"
+textColor = "#1c1c22"
+linkColor = "#4f46e5"
+borderColor = "#e2e2e8"
+greenColor = "#1a7f4b"
+orangeColor = "#b4690e"
+redColor = "#c8322b"
+violetColor = "#7c3aed"
+grayColor = "#64646e"
+
+[theme.dark]
+primaryColor = "#818cf8"
+backgroundColor = "#131318"
+secondaryBackgroundColor = "#1d1d25"
+codeBackgroundColor = "#1d1d25"
+textColor = "#eeeef2"
+linkColor = "#a5b4fc"
+borderColor = "#32323d"
+greenColor = "#4ade80"
+orangeColor = "#fbbf24"
+redColor = "#f87171"
+violetColor = "#a78bfa"
+grayColor = "#9494a0"
+
+[theme.light.sidebar]
+backgroundColor = "#fafafc"
+secondaryBackgroundColor = "#f0f0f4"
+borderColor = "#e2e2e8"
+
+[theme.dark.sidebar]
+backgroundColor = "#0e0e12"
+secondaryBackgroundColor = "#1d1d25"
+borderColor = "#26262f"

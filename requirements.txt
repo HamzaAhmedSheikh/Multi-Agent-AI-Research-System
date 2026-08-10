@@ -10,6 +10,9 @@ openai>=1.30.0
 # Tavily Search Tool
 tavily-python>=0.3.0
 
+# Web UI (requires >=1.57 for the theming and layout APIs used in app.py)
+streamlit>=1.57
+
 # Web scraping
 beautifulsoup4>=4.12.0
 requests>=2.31.0
