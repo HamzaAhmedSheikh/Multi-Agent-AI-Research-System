@@ -1,7 +1,8 @@
-
 # 🔎 Multi-Agent AI Research System
 
-A multi-agent AI system that autonomously **researches, analyzes, and generates structured reports** on any topic. Four specialized agents collaborate in a pipeline — **Search → Reader → Writer → Critic** — powered by LLMs and LangChain (LCEL).
+The **Multi-Agent AI Research System** is an autonomous AI framework that uses multiple specialized agents to collaboratively research, analyze, and generate structured reports on any topic. It replaces single-model responses with a coordinated system of agents—**Search → Reader → Writer → Critic**—powered by LLMs and LangChain (LCEL).
+
+Built using LangChain LCEL and a shared pipeline architecture, the system enables seamless collaboration between agents to produce accurate and well-structured research outputs. This project demonstrates a production-style agentic AI system designed for real-world research automation and intelligent workflow orchestration.
 
 Run it two ways: a **Streamlit web app** or a simple **command-line pipeline**.
 
